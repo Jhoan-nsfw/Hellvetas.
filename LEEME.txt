@@ -1,0 +1,16 @@
+HELVETAS BOLIVIA - Sistema de seguimiento de proyectos (estructura MVC)
+
+Para usarlo
+  1. Encender MySQL en XAMPP e importar BD_helvetas_v2.sql en phpMyAdmin (se puede importar más de una vez).
+  2. pip install mysql-connector-python bcrypt     (Pillow es opcional, para fotos JPG)
+  3. Abrir esta carpeta en VS Code y ejecutar main.py
+
+Carpetas
+  modelo/        datos.py: conexión a MySQL, consultas SQL y reglas (validaciones, contraseñas, bloqueo).
+  vista/         Pantallas de Tkinter: lo que se ve y los botones. No tienen SQL.
+  controlador/   Un archivo por tema (sesión, proyectos, actividades, seguimientos, usuarios, reportes,
+                 bitácora, inicio). Reciben lo que hace el usuario, se lo piden al modelo y devuelven el resultado.
+  assets/        Logos.
+  main.py        Arranque.
+
+Si MySQL tiene contraseña o usa otro puerto, cambia CONFIG al inicio de modelo/datos.py.
